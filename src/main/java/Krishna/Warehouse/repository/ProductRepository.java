@@ -3,8 +3,11 @@ package Krishna.Warehouse.repository;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.springframework.stereotype.Repository;
+
 import Krishna.Warehouse.entity.Product;
 
+@Repository
 public class ProductRepository {
 
     // in memory database

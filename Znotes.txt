@@ -1,0 +1,17 @@
+Learned Topic 
+
+forEach Lambda
+--------------------1------------------------
+If you want to avoid prefix confusion:
+hasAuthority("ADMIN")
+instead of:
+hasRole("ADMIN")
+---------------------2-----------------------
+Filters = Always run first  
+Authorization = Decision after filters
+---------------------------------------------
+authentication workflow with jwt 
+filter works before dispatcherservlet 
+interceptor work before controller 
+----------------------------------------------
+Never use static methods or new ClassName() on a @Component bean — always @Autowired it.
